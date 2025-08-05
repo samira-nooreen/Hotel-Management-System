@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<?import javafx.scene.effect.GaussianBlur?>
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.newfx.BookingController" prefWidth="900" prefHeight="600">
+
+    <!-- Background Image with Gaussian Blur -->
+    <ImageView fx:id="backgroundImageView" fitWidth="900" fitHeight="600" preserveRatio="false">
+        <image>
+            <Image url="@img.png" />
+        </image>
+        <effect>
+            <GaussianBlur radius="20"/>
+        </effect>
+    </ImageView>
+
+    <!-- Dark semi-transparent overlay for better contrast -->
+    <Rectangle width="900" height="600" fill="#000000" opacity="0.4" />
+
+    <!-- Foreground Content -->
+    <AnchorPane>
+        <VBox spacing="20" alignment="TOP_CENTER" layoutX="50" layoutY="20" prefWidth="700" style="-fx-background-color: transparent;">
+            <!-- Title -->
+            <Label text="📖 Booking Management Page" style="-fx-font-size: 28px; -fx-text-fill: #FFFFFF; -fx-font-weight: bold;" />
+
+            <!-- Form Grid -->
+            <GridPane hgap="20" vgap="20" style="-fx-background-color: transparent;">
+                <padding>
+                    <Insets top="10" right="10" bottom="10" left="10"/>
+                </padding>
+
+                <!-- Customer -->
+                <Label text="Customer:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="customerField" prefWidth="250" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <!-- Room -->
+                <Label text="Room:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="roomCombo" prefWidth="250" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <!-- Check-In Date -->
+                <Label text="Check-In Date:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <DatePicker fx:id="checkInDate" prefWidth="250" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <!-- Check-Out Date -->
+                <Label text="Check-Out Date:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <DatePicker fx:id="checkOutDate" prefWidth="250" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <!-- Guests -->
+                <Label text="Guests:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <Spinner fx:id="guestSpinner" prefWidth="100" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                <!-- Special Requests -->
+                <Label text="Special Requests:" style="-fx-text-fill: #FFFFFF; -fx-font-size: 16px;" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <TextArea fx:id="specialRequests" prefRowCount="3" prefWidth="300" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <!-- Buttons -->
+            <HBox spacing="30" alignment="CENTER" style="-fx-background-color: transparent;">
+                <Button text="Confirm Booking" style="-fx-font-size: 14px; -fx-background-color:  #1e3d59; -fx-text-fill: white; -fx-padding: 8 16; -fx-cursor: hand;" onAction="#handleConfirmBooking" />
+                <Button fx:id="backButton" text="⬅ Back to Dashboard" style="-fx-font-size: 14px; -fx-background-color:  #1e3d59; -fx-text-fill: white; -fx-padding: 8 16; -fx-cursor: hand;" onAction="#handleBack" />
+            </HBox>
+        </VBox>
+    </AnchorPane>
+</StackPane>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.newfx.ReportsController"
+           style="-fx-background-color: #2c3e50;"
+           prefWidth="900" prefHeight="600">
+
+    <VBox spacing="20" alignment="CENTER" style="-fx-padding: 30;">
+        <Label text="Reports and History"
+               style="-fx-font-size: 26px; -fx-text-fill: white; -fx-font-weight: bold;" />
+
+        <TabPane prefWidth="700" prefHeight="400">
+            <tabs>
+
+                <Tab text="Guest History" closable="false">
+                    <TableView fx:id="guestHistoryTable">
+                        <columns>
+                            <TableColumn fx:id="guestNameCol" text="Guest Name" prefWidth="200"/>
+                            <TableColumn fx:id="roomTypeCol" text="Room Type" prefWidth="150"/>
+                            <TableColumn fx:id="paymentCol" text="Payment (₹)" prefWidth="150"/>
+                            <TableColumn fx:id="dateCol" text="Date" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+                <Tab text="Billing" closable="false">
+                    <TableView fx:id="billingTable">
+                        <columns>
+                            <TableColumn fx:id="billingGuestCol" text="Guest Name" prefWidth="200"/>
+                            <TableColumn fx:id="amountCol" text="Amount (₹)" prefWidth="150"/>
+                            <TableColumn fx:id="methodCol" text="Payment Method" prefWidth="150"/>
+                            <TableColumn fx:id="billDateCol" text="Date" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+                <Tab text="Room Usage" closable="false">
+                    <TableView fx:id="roomUsageTable">
+                        <columns>
+                            <TableColumn fx:id="roomNumberCol" text="Room No" prefWidth="150"/>
+                            <TableColumn fx:id="statusCol" text="Status" prefWidth="150"/>
+                            <TableColumn fx:id="occupancyDateCol" text="Date" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+                <Tab text="Staff Logs" closable="false">
+                    <TableView fx:id="staffLogTable">
+                        <columns>
+                            <TableColumn fx:id="staffNameCol" text="Staff Name" prefWidth="200"/>
+                            <TableColumn fx:id="activityCol" text="Activity" prefWidth="250"/>
+                            <TableColumn fx:id="staffDateCol" text="Date" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+                <Tab text="Revenue" closable="false">
+                    <TableView fx:id="revenueTable">
+                        <columns>
+                            <TableColumn fx:id="revenueDateCol" text="Date" prefWidth="200"/>
+                            <TableColumn fx:id="revenueAmountCol" text="Total Revenue (₹)" prefWidth="200"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+                <Tab text="Occupancy" closable="false">
+                    <TableView fx:id="occupancyTable">
+                        <columns>
+                            <TableColumn fx:id="occupancyDateCol1" text="Date" prefWidth="200"/>
+                            <TableColumn fx:id="occupancyRateCol" text="Occupancy Rate (%)" prefWidth="200"/>
+                        </columns>
+                    </TableView>
+                </Tab>
+
+            </tabs>
+        </TabPane>
+
+        <HBox alignment="CENTER">
+            <Button text="⬅ Back to Dashboard" onAction="#handleBack"
+                    style="-fx-font-size: 14px;
+                           -fx-background-color: #bdc3c7;
+                           -fx-text-fill: black;
+                           -fx-background-radius: 8;
+                           -fx-padding: 8 20;
+                           -fx-cursor: hand;" />
+        </HBox>
+    </VBox>
+</StackPane>

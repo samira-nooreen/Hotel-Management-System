@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.newfx.CustomerManagement"
+           prefWidth="900" prefHeight="600"
+           style="-fx-background-color: #2c3e50;">
+
+    <VBox spacing="20" alignment="CENTER" style="-fx-padding: 30;">
+        <Label text="Customer Management"
+               style="-fx-font-size: 26px; -fx-text-fill: white; -fx-font-weight: bold;" />
+
+        <!-- Customer List -->
+        <ListView fx:id="customerList" prefHeight="250" prefWidth="700"
+                  style="-fx-background-color: #34495e;
+                         -fx-border-color: gray;
+                         -fx-border-radius: 8;
+                         -fx-text-fill: white;
+                         -fx-font-size: 14px;" />
+
+        <!-- Input Fields -->
+        <HBox spacing="10" alignment="CENTER">
+            <TextField fx:id="nameField" promptText="Name" prefWidth="150"
+                       style="-fx-background-color: #ecf0f1;
+                              -fx-background-radius: 8;
+                              -fx-prompt-text-fill: gray;" />
+            <TextField fx:id="contactField" promptText="Contact" prefWidth="150"
+                       style="-fx-background-color: #ecf0f1;
+                              -fx-background-radius: 8;
+                              -fx-prompt-text-fill: gray;" />
+            <TextField fx:id="preferencesField" promptText="Preferences" prefWidth="150"
+                       style="-fx-background-color: #ecf0f1;
+                              -fx-background-radius: 8;
+                              -fx-prompt-text-fill: gray;" />
+        </HBox>
+
+        <!-- Action Buttons -->
+        <HBox spacing="10" alignment="CENTER">
+            <Button text="Add" onAction="#handleAdd"
+                    style="-fx-font-size: 14px;
+                           -fx-background-color: #1abc9c;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 8;
+                           -fx-padding: 8 16;
+                           -fx-cursor: hand;" />
+            <Button text="Edit" onAction="#handleEdit"
+                    style="-fx-font-size: 14px;
+                           -fx-background-color: #3498db;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 8;
+                           -fx-padding: 8 16;
+                           -fx-cursor: hand;" />
+            <Button text="Delete" onAction="#handleDelete"
+                    style="-fx-font-size: 14px;
+                           -fx-background-color: #e74c3c;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 8;
+                           -fx-padding: 8 16;
+                           -fx-cursor: hand;" />
+        </HBox>
+
+        <!-- Back Button -->
+        <HBox alignment="CENTER">
+            <Button text="⬅ Back to Dashboard" onAction="#handleBack"
+                    style="-fx-font-size: 14px;
+                           -fx-background-color: #bdc3c7;
+                           -fx-text-fill: black;
+                           -fx-background-radius: 8;
+                           -fx-padding: 8 16;
+                           -fx-cursor: hand;" />
+        </HBox>
+    </VBox>
+</StackPane>

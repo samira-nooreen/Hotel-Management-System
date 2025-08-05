@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.newfx.HelloController"
+            prefWidth="600" prefHeight="400">
+
+    <!-- Background Image -->
+    <ImageView fitWidth="600" fitHeight="400" preserveRatio="false">
+        <image>
+            <Image url="@hotel-background.jpg"/>
+        </image>
+    </ImageView>
+
+    <!-- Login Box -->
+    <VBox layoutX="150" layoutY="100" prefWidth="350" prefHeight="250"
+          spacing="15" alignment="CENTER"
+          style="-fx-background-color: rgba(255, 255, 255, 0.8); -fx-background-radius: 10;">
+        <padding>
+            <Insets top="20" right="20" bottom="10" left="20"/>
+        </padding>
+
+        <Label text="🏨 Hotel Management System"
+               style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #1e3d59;" />
+
+        <!-- Increased size fields -->
+        <TextField fx:id="usernameField" promptText="Username" prefWidth="250" prefHeight="32"/>
+        <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250" prefHeight="32"/>
+
+        <!-- Corrected style attribute -->
+        <Button text="Login" onAction="#handleLogin"
+                style="-fx-font-size: 14px; -fx-background-color:  #1e3d59; -fx-text-fill: white; -fx-padding: 8 16; -fx-cursor: hand;" />
+        <Label fx:id="errorLabel" textFill="red"/>
+    </VBox>
+</AnchorPane>
+

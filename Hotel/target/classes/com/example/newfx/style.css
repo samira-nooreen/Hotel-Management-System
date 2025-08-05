@@ -1,0 +1,65 @@
+.dashboard-root {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.top-bar {
+    -fx-background-color: #1e3d59;
+    -fx-padding: 15px;
+}
+
+.top-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.logout-button {
+    -fx-background-color: #cc0000;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 5 15 5 15;
+}
+
+.logout-button:hover {
+    -fx-background-color: #a30000;
+}
+
+.side-menu {
+    -fx-background-color: #1e3d59;
+    -fx-padding: 20px 10px;
+}
+
+.menu-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10 0;
+}
+
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 10;
+    -fx-cursor: hand;
+    -fx-background-radius: 5px;
+}
+
+.menu-button:hover {
+    -fx-background-color: #304b6e;
+}
+
+.content-area {
+    -fx-background-color: #f5f9ff;
+    -fx-padding: 20px;
+}
+
+/* styles.css */
+.root {
+    -fx-background-image: url('images/customer.jpg');
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;
+}
